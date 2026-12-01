@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atendimento ao vivo</title>
+  <meta name="description" content="Fale com nossa equipe pelo chat ao vivo.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, var(--bg), #1e3a8a);
+      color: var(--text);
+      padding: 24px;
+    }
+    main {
+      background: var(--card);
+      max-width: 480px;
+      width: 100%;
+      border-radius: 20px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+    .icon {
+      width: 72px; height: 72px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: #dbeafe;
+      display: grid; place-items: center;
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 12px; }
+    p { color: var(--muted); line-height: 1.55; margin: 0 0 24px; }
+    .status {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .9rem; color: #15803d; font-weight: 600;
+    }
+    .status::before {
+      content: ""; width: 10px; height: 10px; border-radius: 50%;
+      background: #22c55e; box-shadow: 0 0 0 4px #dcfce7;
+    }
+    .hint { margin-top: 24px; font-size: .9rem; }
+    .hint strong { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </div>
+    <h1>Fale com a gente</h1>
+    <p>Tire suas dúvidas, peça um orçamento ou receba suporte direto com nossa equipe pelo chat ao vivo.</p>
+    <span class="status">Atendimento online</span>
+    <p class="hint">Clique no <strong>balão de chat</strong> no canto da tela para começar.</p>
+  </main>
+
+  <script src="https://widgets.leadconnectorhq.com/loader.js"
+          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+          data-widget-id="6b0edea32253dd70bc349358"></script>
+</body>
+</html>
